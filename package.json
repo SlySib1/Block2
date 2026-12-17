@@ -1,0 +1,16 @@
+{
+  "name": "pn-software-engineers-block2",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Portfolio Phúc & Nhật — Block 1 static site và Block 2 local Nginx",
+  "scripts": {
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/run-nginx.ps1",
+    "stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/stop-nginx.ps1",
+    "setup:server": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup-nginx.ps1",
+    "verify": "node scripts/verify.mjs",
+    "demo:404": "node scripts/open-404-demo.mjs"
+  },
+  "devDependencies": {
+    "patchright": "^1.61.1"
+  }
+}

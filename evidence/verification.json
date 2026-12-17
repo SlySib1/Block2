@@ -1,0 +1,168 @@
+{
+  "acceptance": {
+    "filtering": "Enter + Space, native buttons, and live result count verified; mouse clicks use the same handler",
+    "document": {
+      "method": "GET",
+      "url": "/",
+      "status": 200,
+      "resourceType": "document",
+      "contentType": "text/html",
+      "bytes": 13410
+    },
+    "stylesheet": {
+      "method": "GET",
+      "url": "/css/styles.css",
+      "status": 200,
+      "resourceType": "stylesheet",
+      "contentType": "text/css",
+      "bytes": 22029
+    },
+    "script": {
+      "method": "GET",
+      "url": "/js/app.js",
+      "status": 200,
+      "resourceType": "script",
+      "contentType": "application/javascript",
+      "bytes": 1025
+    },
+    "image": {
+      "method": "GET",
+      "url": "/assets/team.svg",
+      "status": 200,
+      "resourceType": "image",
+      "contentType": "image/svg+xml",
+      "bytes": 5659
+    },
+    "missing": {
+      "method": "GET",
+      "url": "/api/does-not-exist",
+      "status": 404,
+      "resourceType": "document",
+      "contentType": "text/html",
+      "bytes": 2524
+    },
+    "missingAsset": {
+      "method": "GET",
+      "url": "/assets/missing.png",
+      "status": 404,
+      "contentType": "text/html"
+    },
+    "directoryIndex": "No directory listing; GET /assets/ is 403",
+    "sourceNotExposed": "GET /../server/nginx.conf -> 404",
+    "mobile": {
+      "innerWidth": 390,
+      "rootScrollWidth": 390,
+      "bodyScrollWidth": 390,
+      "columns": 1,
+      "heroWidth": 346
+    },
+    "tablet": {
+      "innerWidth": 768,
+      "rootScrollWidth": 768,
+      "bodyScrollWidth": 768,
+      "columns": 2,
+      "heroWidth": 700
+    },
+    "wide": {
+      "innerWidth": 1440,
+      "rootScrollWidth": 1440,
+      "bodyScrollWidth": 1440,
+      "columns": 2,
+      "heroWidth": 1200
+    },
+    "browser": {
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (Not Found)"
+      ],
+      "expected404Console": true,
+      "failedRequests": []
+    }
+  },
+  "responses": [
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/",
+      "type": "text/html"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/css/styles.css",
+      "type": "text/css"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/team.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/js/app.js",
+      "type": "application/javascript"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/favicon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/favicon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/",
+      "type": "text/html"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/css/styles.css",
+      "type": "text/css"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/js/app.js",
+      "type": "application/javascript"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/team.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/favicon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 404,
+      "url": "http://127.0.0.1:8080/api/does-not-exist",
+      "type": "text/html"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/css/styles.css",
+      "type": "text/css"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/logo.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "status": 200,
+      "url": "http://127.0.0.1:8080/assets/favicon.svg",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#152b27">
+  <title>404 — Không tìm thấy trang | Phúc &amp; Nhật</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 40px 0
+    }
+
+    .error-card {
+      max-width: 680px;
+      margin: auto;
+      padding: 50px 46px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--white)
+    }
+
+    .error-code {
+      font: 110px/1 var(--display);
+      color: var(--rust);
+      margin-bottom: 14px
+    }
+
+    .error-card h1 {
+      font-size: 40px;
+      letter-spacing: -1.6px
+    }
+
+    .error-card p {
+      color: var(--ink-soft);
+      margin-bottom: 26px
+    }
+
+    .error-card .brand {
+      margin-bottom: 45px
+    }
+
+    .error-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap
+    }
+
+    .error-links .btn-quiet {
+      padding: 10px 14px;
+      font-size: 12px
+    }
+
+    @media(max-width:520px) {
+      .error-page {
+        padding: 22px 0
+      }
+
+      .error-card {
+        padding: 30px 22px
+      }
+
+      .error-code {
+        font-size: 86px
+      }
+
+      .error-card h1 {
+        font-size: 32px
+      }
+
+      .error-card .brand {
+        margin-bottom: 32px
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="error-page container">
+    <article class="error-card">
+      <a class="brand" href="/"><img class="brand-mark" src="/assets/logo.svg" width="52" height="52" alt="" aria-hidden="true"><span>Phúc &amp;
+          Nhật<small>Product engineers</small></span></a>
+      <p class="eyebrow"><span class="eyebrow-line" aria-hidden="true"></span> Lỗi đường dẫn / 404</p>
+      <div class="error-code" aria-hidden="true">404.</div>
+      <h1>Trang này chưa tồn tại.</h1>
+      <p>Đường dẫn bạn yêu cầu không có tệp tương ứng trên máy chủ. Quay về trang chủ để xem hồ sơ và sản phẩm của chúng
+        tôi.</p>
+      <div class="error-links"><a class="btn btn-primary" href="/">Về trang chủ <span aria-hidden="true">→</span></a><a
+          class="btn btn-quiet" href="/api/does-not-exist">Request minh họa 404 <span aria-hidden="true">↗</span></a>
+      </div>
+    </article>
+  </main>
+</body>
+
+</html>

@@ -1,0 +1,7 @@
+logs/
+server/logs/
+.work/
+tools/runtime/
+node_modules/
+*.zip
+_site/
